@@ -6,18 +6,24 @@ import {
   SignUpButton,
   SignOutButton,
 } from "@clerk/nextjs";
+import Hero from "@/components/landing/Hero";
+import CTA from "@/components/landing/CTA";
+import PricingSection from "@/components/landing/PricingSection";
+import HowItWorks from "@/components/landing/HowItWorks";
+import Header from "@/components/landing/Header";
+import Footer from "@/components/landing/Footer";
+import WhatToAsk from "@/components/landing/WhatToAsk";
 
 export default function Home() {
   return (
-    <div>
-      <h1>Home page</h1>
-      <SignedOut>
-        <SignUpButton mode="modal">Sign up</SignUpButton>
-      </SignedOut>
-
-      <SignedIn>
-        <SignOutButton>logout</SignOutButton>
-      </SignedIn>
+    <div className="min-h-screen bg-background">
+      <Header />
+      <Hero />
+      <HowItWorks />
+      <WhatToAsk />
+      <PricingSection />
+      <CTA />
+      <Footer />
     </div>
   );
 }
